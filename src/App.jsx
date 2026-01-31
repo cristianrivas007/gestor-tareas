@@ -65,7 +65,7 @@ export default function App() {
             ✨ Gestor de Tareas
           </h1>
           <p className="text-gray-600 text-lg">
-            Ejemplo de aplicación interactiva creada con React
+            {/*Ejemplo de aplicación interactiva creada con React*/}
           </p>
         </div>
 
